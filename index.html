@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AG Business</title>
+<style>
+  :root {
+    --primary: #f4a261; /* warm accent - easy to change */
+    --dark: #264653;
+    --light: #f8f9fa;
+    --text: #333;
+  }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: system-ui, -apple-system, sans-serif; color: var(--text); line-height: 1.6; }
+  header { background: var(--dark); color: white; padding: 1.5rem; text-align: center; }
+  .hero { background: var(--primary); color: white; padding: 4rem 1rem; text-align: center; }
+  .hero h1 { font-size: 2.5rem; margin-bottom: 0.5rem; }
+  .container { max-width: 1000px; margin: 0 auto; padding: 3rem 1rem; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem; margin-top: 2rem; }
+  .card { background: var(--light); padding: 1.5rem; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.08); }
+  .btn { display: inline-block; background: var(--dark); color: green; padding: 0.8rem 1.5rem; border-radius: 8px; text-decoration: none; margin-top: 1rem; }
+  .btn:hover { opacity: 0.9; }
+  footer { background: var(--dark); color: white; text-align: center; padding: 1.5rem; margin-top: 3rem; }
+  h2 { color: var(--dark); margin-bottom: 1rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <h3>AG Business</h3>
+</header>
+
+<section class="hero">
+  <h1>Welcome to AG Business</h1>
+  <p>Quality you can trust, service you can feel</p>
+  <a href="#contact" class="btn">Get in Touch</a>
+</section>
+
+<section class="container" id="about">
+  <h2>About Us</h2>
+  <p>We’re a local family business dedicated to [provusions and other service]. Built on care, reliability, and a personal touch that big companies can’t match.</p>
+</section>
+
+<section class="container" id="services">
+  <h2>What We Offer</h2>
+  <div class="grid">
+    <div class="card">
+      <h3>Provision</h3>
+      <p>We sell all Kinds of provisions including Sardine,sugar and other things.</p>
+    </div>
+    <div class="card">
+      <h3>Rice and Gari</h3>
+      <p>We sell local Gari and rice.This products are straight from the farmers so it fresh and great.</p>
+    </div>
+    <div class="card">
+      <h3>Ice Block</h3>
+      <p>We also have ice block at our place and it hard and last for long period of time.</p>
+    </div>
+  </div>
+</section>
+
+<section class="container" id="contact">
+  <h2>Contact</h2>
+  <p><strong>Phone:</strong> +233 548713009 or +233 555031893</p>
+  <p><strong>Email:</strong> amoakogifty344@gmail.com</p>
+  <p><strong>Location:</strong> Nkawkaw, Ghana</p>
+  <a href="https://wa.me/233XXXXXXXXX" class="btn">Message on WhatsApp</a>
+</section>
+
+<footer>
+  <p>© 2026 AG Business. All rights reserved.</p>
+</footer>
+
+</body>
+</html>
